@@ -1,0 +1,34 @@
+# Core AI and Machine Learning
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+openai-clip>=1.0.1
+# Note: CLIP functionality available through transformers library
+
+# Media Processing
+opencv-python>=4.8.0
+ffmpeg-python>=0.2.0
+pysrt>=1.1.2
+Pillow>=10.0.0
+
+# Vector Storage (local file-based)
+chromadb>=0.4.0
+
+# Local Database and Data Processing
+sqlalchemy>=2.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+numpy>=1.24.0
+tqdm>=4.66.0
+
+# Configuration and CLI
+pyyaml>=6.0
+click>=8.0.0
+
+# Scene Detection
+scenedetect[opencv]>=0.6.0
+
+# System Monitoring
+psutil>=5.9.0

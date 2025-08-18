@@ -1,0 +1,25 @@
+services:
+  media-vectorizer:
+    build: .
+    environment:
+      - MEDIA_PATH=/app/media
+      - FRAMES_PATH=/app/frames
+      - VECTOR_DB_TYPE=chroma
+      - CHROMA_PATH=/app/chroma
+      - CLIP_MODEL=ViT-B/32
+      - SENTENCE_MODEL=all-MiniLM-L6-v2
+      - DEVICE=cpu
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./media:/app/media:ro
+      - ./frames:/app/frames
+      - ./chroma:/app/chroma
+      - ./logs:/app/logs
+      - model_cache:/app/.cache
+    stdin_open: true
+    tty: true
+    # No command specified - uses Dockerfile CMD
+
+volumes:
+  model_cache:
+    driver: local
